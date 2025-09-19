@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Scientific Calculator — Priyanshu</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="description" content="Professional responsive scientific calculator by Priyanshu" />
+</head>
+
+<body>
+    <main class="app">
+        <header class="app-header">
+            <div class="brand">
+                <h1>Scientific<span class="accent">Calc</span></h1>
+                <p class="tag">Powerful • Accurate • Responsive</p>
+            </div>
+            <div class="mode-row">
+                <label class="toggle">
+                    <input id="angleToggle" type="checkbox" />
+                    <span>Degrees</span>
+                </label>
+            </div>
+        </header>
+
+        <section class="calculator" role="application" aria-label="Scientific calculator">
+            <div class="display">
+                <div id="history" class="history"></div>
+                <div id="result" class="result">0</div>
+            </div>
+
+            <div class="buttons" id="buttons">
+                <!-- function row -->
+                <button class="btn fn" data-action="clear">C</button>
+                <button class="btn fn" data-action="back">⌫</button>
+                <button class="btn fn" data-action="(">(</button>
+                <button class="btn fn" data-action=")">)</button>
+
+                <!-- second row -->
+                <button class="btn fn" data-insert="sin(">sin</button>
+                <button class="btn fn" data-insert="cos(">cos</button>
+                <button class="btn fn" data-insert="tan(">tan</button>
+                <button class="btn op" data-insert="^">xʸ</button>
+
+                <!-- third row -->
+                <button class="btn fn" data-insert="asin(">asin</button>
+                <button class="btn fn" data-insert="acos(">acos</button>
+                <button class="btn fn" data-insert="atan(">atan</button>
+                <button class="btn op" data-insert="!">n!</button>
+
+                <!-- fourth row -->
+                <button class="btn num" data-insert="7">7</button>
+                <button class="btn num" data-insert="8">8</button>
+                <button class="btn num" data-insert="9">9</button>
+                <button class="btn op" data-insert="÷">÷</button>
+
+                <!-- fifth row -->
+                <button class="btn num" data-insert="4">4</button>
+                <button class="btn num" data-insert="5">5</button>
+                <button class="btn num" data-insert="6">6</button>
+                <button class="btn op" data-insert="×">×</button>
+
+                <!-- sixth row -->
+                <button class="btn num" data-insert="1">1</button>
+                <button class="btn num" data-insert="2">2</button>
+                <button class="btn num" data-insert="3">3</button>
+                <button class="btn op" data-insert="-">-</button>
+
+                <!-- seventh row -->
+                <button class="btn num" data-insert="0">0</button>
+                <button class="btn num" data-insert=".">.</button>
+                <button class="btn fn" data-action="const" data-value="pi">π</button>
+                <button class="btn op" data-insert="+">+</button>
+
+                <!-- eighth row: advanced -->
+                <button class="btn fn" data-insert="ln(">ln</button>
+                <button class="btn fn" data-insert="log(">log</button>
+                <button class="btn fn" data-insert="sqrt(">√</button>
+                <button class="btn eq" id="equals">=</button>
+
+                <!-- bottom memory + extra -->
+                <button class="btn mem" id="memStore">M+</button>
+                <button class="btn mem" id="memRecall">MR</button>
+                <button class="btn mem" id="memClear">MC</button>
+                <button class="btn mem" id="percent">%</button>
+            </div>
+        </section>
+
+        <aside class="author">
+            <div class="author-card">
+                <div class="author-left">
+                    <!-- Instagram SVG icon -->
+                    <a id="instaLink" href="https://www.instagram.com/showlittlemercy/" target="_blank" rel="noopener"
+                        aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" class="insta-icon" aria-hidden="true">
+                            <path
+                                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2a4.8 4.8 0 1 0 .001 9.601A4.8 4.8 0 0 0 12 8.2zM18.6 6.1a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="author-right">
+                    <h3>Priyanshu</h3>
+                    <p class="author-text">
+                        Creator & Developer. This scientific calculator is designed for fast, accurate calculations and
+                        an enjoyable dark UI experience.
+                    </p>
+                    <a class="email" href="mailto:showlittlemercy@gmail.com">showlittlemercy@gmail.com</a>
+                </div>
+            </div>
+        </aside>
+
+        <footer class="app-footer">
+            <p>© <span id="year"></span> Priyanshu — ScientificCalc</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
